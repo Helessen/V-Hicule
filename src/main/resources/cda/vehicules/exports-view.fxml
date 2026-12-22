@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="650.0" prefWidth="1280.0" styleClass="fond-garage-export" stylesheets="@style.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cda.vehicules.controlleur.EtatController">
+   <children>
+      <!-- Titre : identique à l'écran Flotte -->
+      <Label text="Export" textFill="#2e86de">
+         <VBox.margin>
+            <Insets left="50.0" right="25.0" top="25.0" />
+         </VBox.margin>
+         <font>
+            <Font name="System Bold" size="36.0" />
+         </font>
+         <effect>
+            <DropShadow spread="0.5">
+               <color>
+                  <Color red="1.0" green="1.0" blue="1.0" />
+               </color>
+            </DropShadow>
+         </effect>
+      </Label>
+
+      <HBox spacing="25.0" VBox.vgrow="ALWAYS">
+         <VBox.margin>
+            <Insets bottom="25.0" left="25.0" right="25.0" top="20.0" />
+         </VBox.margin>
+         <children>
+
+            <!-- Colonne de gauche : les actions -->
+            <VBox minWidth="380.0" prefWidth="380.0" spacing="14.0" styleClass="carte-export">
+               <padding><Insets bottom="20.0" left="20.0" right="20.0" top="16.0" /></padding>
+               <children>
+                  <Label styleClass="titre-carte" text="Actions" />
+                  <Region maxWidth="Infinity" prefHeight="1.0" styleClass="separateur" />
+
+                  <!-- Action principale : en bleu -->
+                  <Button fx:id="boutonEtatFlotte" maxHeight="-Infinity" maxWidth="Infinity" mnemonicParsing="false" onAction="#onEtatFlotte" styleClass="bouton-action,bouton-action-principal">
+                     <graphic>
+                        <VBox spacing="3.0">
+                           <children>
+                              <Label styleClass="action-titre" text="État de la flotte" />
+                              <Label styleClass="action-description" text="Génère le PDF et l'envoie par mail" />
+                           </children>
+                        </VBox>
+                     </graphic>
+                  </Button>
+
+                  <Button fx:id="boutonExporterAES" maxHeight="-Infinity" maxWidth="Infinity" mnemonicParsing="false" onAction="#onExportSalarieReservation" styleClass="bouton-action">
+                     <graphic>
+                        <VBox spacing="3.0">
+                           <children>
+                              <Label styleClass="action-titre" text="Exporter salariés et réservations" />
+                              <Label styleClass="action-description" text="Fichiers chiffrés en AES (.enc)" />
+                           </children>
+                        </VBox>
+                     </graphic>
+                  </Button>
+
+                  <Button fx:id="boutonLireAES" maxHeight="-Infinity" maxWidth="Infinity" mnemonicParsing="false" onAction="#onLireFichierExporte" styleClass="bouton-action">
+                     <graphic>
+                        <VBox spacing="3.0">
+                           <children>
+                              <Label styleClass="action-titre" text="Lire un fichier exporté" />
+                              <Label styleClass="action-description" text="Déchiffre et affiche le contenu dans l'aperçu" />
+                           </children>
+                        </VBox>
+                     </graphic>
+                  </Button>
+
+                  <Region VBox.vgrow="ALWAYS" />
+                  <Label fx:id="messageExport" maxWidth="Infinity" styleClass="message-export" wrapText="true" />
+               </children>
+            </VBox>
+
+            <!-- Colonne de droite : l'aperçu -->
+            <VBox spacing="14.0" styleClass="carte-export" HBox.hgrow="ALWAYS">
+               <padding><Insets bottom="20.0" left="20.0" right="20.0" top="16.0" /></padding>
+               <children>
+                  <Label styleClass="titre-carte" text="Aperçu" />
+                  <Region maxWidth="Infinity" prefHeight="1.0" styleClass="separateur" />
+                  <TextArea fx:id="apercu" editable="false" promptText="Le contenu de l'export s'affichera ici." styleClass="zone-apercu" wrapText="true" VBox.vgrow="ALWAYS" />
+               </children>
+            </VBox>
+
+         </children>
+      </HBox>
+   </children>
+</VBox>

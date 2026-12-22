@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox fx:id="racine" prefWidth="420.0" prefHeight="540.0" styleClass="fond-ajout-vehicule" stylesheets="@style.css"
+      xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cda.vehicules.controlleur.AjoutVehiculeController">
+   <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+   <children>
+      <VBox styleClass="carte-formulaire" spacing="12.0">
+         <padding><Insets top="16" right="20" bottom="16" left="20"/></padding>
+         <children>
+            <Label fx:id= "titre" text="Nouveau véhicule" styleClass="titre-formulaire"/>
+            <GridPane hgap="12.0" vgap="10.0">
+               <columnConstraints>
+                  <ColumnConstraints halignment="RIGHT" minWidth="140.0"/>
+                  <ColumnConstraints hgrow="ALWAYS"/>
+               </columnConstraints>
+               <children>
+                  <Label text="Immatriculation :" styleClass="libelle-formulaire" GridPane.rowIndex="0"/>
+                  <TextField fx:id="immatriculation" promptText="AA-123-BB" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+                  <Label text="Marque :" styleClass="libelle-formulaire" GridPane.rowIndex="1"/>
+                  <TextField fx:id="marque" promptText="Renault" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                  <Label text="Modèle :" styleClass="libelle-formulaire" GridPane.rowIndex="2"/>
+                  <TextField fx:id="modele" promptText="Clio" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                  <Label text="Kilométrage :" styleClass="libelle-formulaire" GridPane.rowIndex="3"/>
+                  <TextField fx:id="kilometrage" promptText="0" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+                  <Label text="Mise en circulation :" styleClass="libelle-formulaire" GridPane.rowIndex="4"/>
+                  <DatePicker fx:id="date_mec" maxWidth="Infinity" promptText="jj/mm/aaaa" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+               </children>
+            </GridPane>
+            <Label fx:id="message" styleClass="message-erreur" wrapText="true" maxWidth="Infinity"/>
+            <HBox alignment="CENTER_RIGHT" spacing="10.0">
+               <children>
+                  <Button fx:id="annuler" text="Annuler" cancelButton="true" mnemonicParsing="false" onAction="#onAnnuler" styleClass="bouton-menu"/>
+                  <Button fx:id="valider" text="Valider" defaultButton="true" mnemonicParsing="false" onAction="#onValider" styleClass="bouton-valider"/>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</VBox>

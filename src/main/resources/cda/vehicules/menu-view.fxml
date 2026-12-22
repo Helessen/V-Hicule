@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ToolBar?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="racine" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cda.vehicules.controlleur.MenuController">
+   <top>
+      <ToolBar prefHeight="70.0" prefWidth="1278.0" BorderPane.alignment="CENTER">
+        <items>
+            <ImageView fitHeight="112.0" fitWidth="88.0" onMouseClicked="#onAccueil" pickOnBounds="true" preserveRatio="true" styleClass="logo-accueil">
+               <image>
+                  <Image url="@../../images/voiture_pixel.png" />
+               </image>
+            </ImageView>
+            <Region prefHeight="70.0" prefWidth="28.0" />
+            <Button fx:id="boutonAccueil" mnemonicParsing="false" onAction="#onAccueil" styleClass="bouton-accueil" stylesheets="@style.css" text="Accueil" textFill="#2e86de">
+               <font>
+                  <Font name="Consolas Bold" size="24.0" />
+               </font>
+            </Button>
+            <Region prefHeight="70.0" prefWidth="370.0" />
+          <Button fx:id="boutonVehicules" mnemonicParsing="false" onAction="#onVehicules" prefHeight="30.0" prefWidth="180.0" styleClass="bouton-menu" stylesheets="@style.css" text="Véhicules" textAlignment="CENTER" textFill="#3e4656">
+               <font>
+                  <Font name="Consolas" size="14.0" />
+               </font>
+            </Button>
+            <Region prefHeight="10.0" prefWidth="10.0" />
+            <Button fx:id="boutonReservations" mnemonicParsing="false" onAction="#onReservations" prefHeight="30.0" prefWidth="180.0" styleClass="bouton-menu" stylesheets="@style.css" text="Réservation/Salariés" textFill="#3e4656">
+               <font>
+                  <Font name="Consolas" size="14.0" />
+               </font>
+            </Button>
+            <Region prefHeight="10.0" prefWidth="10.0" />
+            <Button fx:id="boutonExports" mnemonicParsing="false" onAction="#onExports" prefHeight="30.0" prefWidth="180.0" styleClass="bouton-menu" stylesheets="@style.css" text="Export">
+               <font>
+                  <Font name="Consolas" size="14.0" />
+               </font>
+            </Button>
+        </items>
+         <padding>
+            <Insets left="30.0" right="30.0" />
+         </padding>
+      </ToolBar>
+   </top>
+   <center>
+      <Pane fx:id="fond" prefHeight="650.0" prefWidth="1280.0" styleClass="fond-garage" stylesheets="@style.css" BorderPane.alignment="CENTER">
+         <children>
+            <Pane layoutX="112.0" layoutY="119.0" onMouseClicked="#onVehicules" onMouseEntered="#onHoverVehicules" onMouseExited="#resetFond" prefHeight="313.0" prefWidth="289.0" styleClass="zone-survol-1" stylesheets="@style.css" />
+            <Pane layoutX="496.0" layoutY="119.0" onMouseClicked="#onReservations" onMouseEntered="#onHoverSalarie" onMouseExited="#resetFond" prefHeight="314.0" prefWidth="290.0" styleClass="zone-survol-2" stylesheets="@style.css" />
+            <Pane layoutX="880.0" layoutY="119.0" onMouseClicked="#onExports" onMouseEntered="#onHoverExport" onMouseExited="#resetFond" prefHeight="314.0" prefWidth="290.0" styleClass="zone-survol-3" stylesheets="@style.css" />
+         </children>
+      </Pane>
+   </center>
+</BorderPane>

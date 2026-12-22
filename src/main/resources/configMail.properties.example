@@ -1,0 +1,5 @@
+# Copier ce fichier sous le nom configMail.properties (ignoré par git) et renseigner les valeurs.
+# Clé API Brevo : ne jamais la publier.
+cleApi=
+envoyeur=expediteur@example.com
+receveur=destinataire@example.com

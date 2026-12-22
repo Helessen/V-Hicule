@@ -1,0 +1,330 @@
+.fond-garage {
+    -fx-background-image: url("../../images/fond_garage.png");
+    -fx-background-size: 100% auto;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center bottom;
+}
+
+.fond-garage-vehicule {
+    -fx-background-image: url("../../images/garage_vehicule.png");
+    -fx-background-size: 100% auto;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center bottom;
+}
+
+.fond-garage-salarie {
+    -fx-background-image: url("../../images/garage_salarie.png");
+    -fx-background-size: 100% auto;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center bottom;
+}
+
+.fond-garage-export {
+    -fx-background-image: url("../../images/garage_export.png");
+    -fx-background-size: 100% auto;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center bottom;
+}
+
+.fond-ajout-vehicule {
+    -fx-background-image: url("../../images/ajout_vehicule.png");
+    -fx-background-size: 100% auto;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center bottom;
+}
+
+.zone-survol-1 {
+    -fx-background-color: transparent;
+}
+
+.zone-survol-2 {
+    -fx-background-color: transparent;
+}
+.zone-survol-3 {
+    -fx-background-color: transparent;
+}
+
+.bouton-menu {
+    -fx-border-color: #3e4656;
+    -fx-border-radius: 5px;
+    -fx-background-color: white;
+}
+
+.bouton-menu:hover {
+    -fx-border-width: 3px;
+}
+
+.bouton-menu:pressed {
+    -fx-background-color: #aaaaaa;
+}
+
+.bouton-menu-selected {
+    -fx-border-color: #3e4656;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-background-color: #3e4656;
+}
+
+.bouton-menu-selected:hover {
+    -fx-border-color: white;
+}
+
+/* Bouton "Accueil" de la barre du haut : retour à l'écran des 3 choix */
+.bouton-accueil {
+    -fx-background-color: transparent;
+    -fx-background-radius: 6px;
+    -fx-padding: 2 10 2 10;
+    -fx-cursor: hand;
+}
+
+.bouton-accueil:hover {
+    -fx-background-color: rgba(46, 134, 222, 0.12);
+}
+
+.bouton-accueil:pressed {
+    -fx-background-color: rgba(46, 134, 222, 0.25);
+}
+
+.logo-accueil {
+    -fx-cursor: hand;
+}
+
+/* Le tableau */
+.table-view,
+.table-view:focused {
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+    -fx-background-insets: 0;
+    -fx-border-color: #3e4656;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+/* L'en-tête */
+.table-view .column-header-background,
+.table-view .column-header-background .filler {
+    -fx-background-color: #3e4656;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent #5a6475 transparent transparent;
+    -fx-padding: 8px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER;
+}
+
+/* Les lignes */
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-cell-size: 35px;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f1f4f8;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #d6e9fb;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #2e86de;
+}
+
+.table-row-cell:empty {
+    -fx-background-color: transparent;
+}
+
+/* Les cellules */
+.table-cell {
+    -fx-text-fill: #3e4656;
+    -fx-alignment: CENTER-LEFT;
+    -fx-padding: 0 10px;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: white;
+}
+
+/* Formulaire d'ajout */
+.carte-formulaire {
+    -fx-background-color: rgba(255, 255, 255, 0.88);
+    -fx-background-radius: 5px;
+    -fx-border-color: #3e4656;
+    -fx-border-radius: 5px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 10, 0, 0, 3);
+}
+
+.titre-formulaire {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3e4656;
+}
+
+.libelle-formulaire {
+    -fx-text-fill: #3e4656;
+    -fx-font-weight: bold;
+}
+
+.message-erreur {
+    -fx-text-fill: #c0392b;
+}
+
+.bouton-valider {
+    -fx-background-color: #2e86de;
+    -fx-text-fill: white;
+    -fx-background-radius: 5px;
+    -fx-padding: 6px 18px;
+}
+
+.bouton-valider:hover {
+    -fx-background-color: #1b6fc2;
+}
+
+.fond-modif-vehicule {
+    -fx-background-image: url("../../images/modif_vehicule.png");
+    -fx-background-size: 100% auto;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center bottom;
+}
+
+/* Bouton "Enregistrer" du formulaire en mode modification */
+.bouton-valider-modif {
+    -fx-background-color: #e67e22;
+    -fx-text-fill: white;
+    -fx-background-radius: 5px;
+    -fx-padding: 6px 18px;
+}
+
+.bouton-valider-modif:hover {
+    -fx-background-color: #d35400;
+}
+
+/* Boutons de la colonne "Modification" du tableau */
+.bouton-modifier  { -fx-background-color: #f39c12; -fx-text-fill: white; -fx-background-radius: 5px; -fx-cursor: hand; }
+.bouton-modifier:hover  { -fx-background-color: #e67e22; }
+.bouton-supprimer { -fx-background-color: #e74c3c; -fx-text-fill: white; -fx-background-radius: 5px; -fx-cursor: hand; }
+.bouton-supprimer:hover { -fx-background-color: #c0392b; }
+
+/* Pilules de disponibilité */
+.pilule {
+    -fx-background-radius: 999px;   /* bords complètement arrondis */
+    -fx-padding: 2px 12px;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.pilule-dispo {
+    -fx-background-color: #d5f5e3;  /* vert très clair */
+    -fx-text-fill: #1e8449;         /* vert foncé */
+}
+
+.pilule-deplacement {
+    -fx-background-color: #d6eaf8;  /* bleu très clair */
+    -fx-text-fill: #1b4f72;         /* bleu foncé */
+}
+
+
+/* ---------- Écran Export ---------- */
+.carte-export {
+    -fx-background-color: rgba(255, 255, 255, 0.88);
+    -fx-background-radius: 5px;
+    -fx-border-color: #3e4656;
+    -fx-border-radius: 5px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 10, 0, 0, 3);
+}
+
+.titre-carte {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3e4656;
+}
+
+.separateur {
+    -fx-background-color: #3e4656;
+    -fx-opacity: 0.25;
+    -fx-min-height: 1px;
+    -fx-max-height: 1px;
+}
+
+/* Boutons d'action : une "tuile" avec un titre et une description */
+.bouton-action {
+    -fx-background-color: white;
+    -fx-border-color: #3e4656;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 12px 16px;
+    -fx-alignment: CENTER-LEFT;
+    -fx-cursor: hand;
+}
+
+.bouton-action:hover {
+    -fx-background-color: #d6e9fb;      /* même bleu clair que le survol du tableau */
+    -fx-border-color: #2e86de;
+}
+
+.bouton-action:pressed {
+    -fx-background-color: #b9d7f5;
+}
+
+.action-titre {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3e4656;
+}
+
+.action-description {
+    -fx-font-size: 11px;
+    -fx-text-fill: #6b7486;
+}
+
+/* Action principale (état de la flotte) : en bleu */
+.bouton-action-principal {
+    -fx-background-color: #2e86de;
+    -fx-border-color: #2e86de;
+}
+
+.bouton-action-principal:hover {
+    -fx-background-color: #1b6fc2;
+    -fx-border-color: #1b6fc2;
+}
+
+.bouton-action-principal:pressed {
+    -fx-background-color: #165a9e;
+}
+
+.bouton-action-principal .action-titre,
+.bouton-action-principal .action-description {
+    -fx-text-fill: white;
+}
+
+/* Zone d'aperçu */
+.zone-apercu {
+    -fx-font-family: "Consolas";
+    -fx-font-size: 13px;
+    -fx-text-fill: #3e4656;
+    -fx-prompt-text-fill: #9aa3b2;
+    -fx-background-color: #3e4656, white;   /* bordure + fond */
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 5px;
+}
+
+.zone-apercu .content {
+    -fx-background-color: white;
+    -fx-background-radius: 5px;
+    -fx-padding: 10px;
+}
+
+.zone-apercu:focused {
+    -fx-background-color: #2e86de, white;
+}
+
+/* Message sous les actions (succès / erreur) */
+.message-export {
+    -fx-text-fill: #1e8449;
+    -fx-font-weight: bold;
+}

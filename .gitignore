@@ -1,0 +1,20 @@
+# IDE et outils
+.idea
+*.iml
+.mvn
+mvnw
+mvnw.cmd
+
+# Compilation
+target/
+out/
+
+# Fichiers créés par l'application
+logs/
+exports/
+data/
+
+# Secrets
+configMail.properties
+*.key
+.env

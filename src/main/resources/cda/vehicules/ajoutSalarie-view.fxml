@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<!-- Formulaire "Nouveau salarié", inclus sous la liste des salariés (reservation-view.fxml) -->
+<VBox fx:id="racine" spacing="10.0" styleClass="carte-formulaire" stylesheets="@style.css"
+      xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cda.vehicules.controlleur.AjoutSalarieController">
+   <padding><Insets top="12" right="16" bottom="12" left="16"/></padding>
+   <children>
+      <Label text="Nouveau salarié" styleClass="titre-formulaire"/>
+      <HBox spacing="10.0">
+         <children>
+            <VBox spacing="4.0">
+               <children>
+                  <Label text="Matricule" styleClass="libelle-formulaire"/>
+                  <TextField fx:id="matricule" prefWidth="110.0" promptText="6 chiffres"/>
+               </children>
+            </VBox>
+            <VBox spacing="4.0" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Nom" styleClass="libelle-formulaire"/>
+                  <TextField fx:id="nom" promptText="Dupont"/>
+               </children>
+            </VBox>
+            <VBox spacing="4.0" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label text="Prénom" styleClass="libelle-formulaire"/>
+                  <TextField fx:id="prenom" promptText="Marie"/>
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" spacing="10.0">
+         <children>
+            <Label fx:id="message" styleClass="message-erreur" wrapText="true" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+            <Button text="Annuler" cancelButton="true" mnemonicParsing="false" onAction="#onAnnuler" styleClass="bouton-menu"/>
+            <Button fx:id="valider" text="Valider" defaultButton="true" mnemonicParsing="false" onAction="#onValider" styleClass="bouton-valider"/>
+         </children>
+      </HBox>
+   </children>
+</VBox>
